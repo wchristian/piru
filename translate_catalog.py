@@ -10844,7 +10844,7 @@ def apply_translations(
         if key.strip() and "localizations" not in entry and key not in translations
     ]
 
-    catalog_path.write_text(serialize_catalog(data), encoding="utf-8")
+    catalog_path.write_text(serialize_catalog(data), encoding="utf-8", newline="\n")
     return translated_count, added, missing
 
 
@@ -13299,7 +13299,7 @@ if __name__ == "__main__":
         "version": "1.0",
     }
     (project_root / "Piru/MechanismOfAction.xcstrings").write_text(
-        serialize_catalog(mechanism_catalog), encoding="utf-8"
+        serialize_catalog(mechanism_catalog), encoding="utf-8", newline="\n"
     )
     print(f"Japanese mechanism strings: {len(JA_MOA)}")
 
