@@ -11000,6 +11000,11 @@ except ImportError:
     DE: dict[str, str] = {}
     DE_PLURALS: dict[str, tuple[str, str]] = {}
 
+try:
+    from de_moa_translations import DE_MOA
+except ImportError:
+    DE_MOA: dict[str, str] = {}
+
 # `es` is neutral Spanish for every region. `es-ES` is authored as only the few
 # strings Spain must see differently (the iOS Settings app is "Ajustes" there),
 # but written out in full: iOS does NOT fall back per key from es-ES to es — a
@@ -13309,14 +13314,19 @@ if __name__ == "__main__":
     # DB text is read at runtime, so Xcode cannot extract these keys.
     print()
     print("--- Mechanism of action catalog ---")
+    mechanism_tables = {"de": DE_MOA, "ja": JA_MOA}
     mechanism_catalog = {
         "sourceLanguage": "en",
         "strings": {
             source: {
                 "extractionState": "manual",
-                "localizations": {"ja": {"stringUnit": {"state": "translated", "value": text}}},
+                "localizations": {
+                    lang: {"stringUnit": {"state": "translated", "value": table[source]}}
+                    for lang, table in mechanism_tables.items()
+                    if source in table
+                },
             }
-            for source, text in sorted(JA_MOA.items(), key=lambda pair: pair[0].casefold())
+            for source in sorted(set().union(*mechanism_tables.values()), key=str.casefold)
         },
         "version": "1.0",
     }
@@ -13324,6 +13334,7 @@ if __name__ == "__main__":
         serialize_catalog(mechanism_catalog), encoding="utf-8", newline="\n"
     )
     print(f"Japanese mechanism strings: {len(JA_MOA)}")
+    print(f"German mechanism strings: {len(DE_MOA)}")
 
     # Hand the catalogs back to Xcode to re-collate every key into its
     # canonical order, which stops the IDE from churning the file on the next

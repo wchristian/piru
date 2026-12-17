@@ -3,6 +3,11 @@
 The German table is `localization/de_translations.py` (English catalog key → German), applied by
 `translate_catalog.py`. Every new line follows these rules.
 
+Mechanism-of-action prose from the substance database is in `localization/de_moa_translations.py`,
+keyed by the complete English text, as for Japanese: a changed source text shows in English until its
+key is updated. It keeps every hedge, number and qualifier of the source, in the register of a German
+Fachinformation.
+
 ## Register
 
 - **Du, not Sie.** A sentence that addresses the reader uses informal *du*, lowercase ("Dein Protokoll ist

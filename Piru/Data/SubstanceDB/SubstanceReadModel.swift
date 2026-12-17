@@ -7,12 +7,12 @@ import os
 /// the resolver treats as an English-tier fallback. Carries the SQL fragments
 /// for locale-first text resolution so every text table resolves the same way.
 ///
-/// Spanish, French, Korean, Brazilian Portuguese, Russian, Turkish and German are
+/// Spanish, French, Korean, Brazilian Portuguese, Russian and Turkish are
 /// UI languages whose substance *text* resolves as English — the bundled DB carries
 /// no prose in them — so only their substance titles differ (see
 /// ``LocalizedSubstanceName``).
-/// Japanese also resolves database prose as English. The pharmacology card
-/// translates known mechanism text after source resolution.
+/// Japanese and German also resolve database prose as English. The pharmacology
+/// card translates known mechanism text after source resolution.
 /// Every text resolver gates on ``isChinese``, never on `!= .en`.
 nonisolated enum ContentLanguage: String {
     case de
