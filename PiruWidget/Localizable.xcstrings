@@ -3,6 +3,12 @@
   "strings" : {
     "%@ %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -73,6 +79,12 @@
     },
     "%@ at %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ bei %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -143,6 +155,12 @@
     },
     "%@ at %lld percent" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ bei %lld Prozent"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -214,6 +232,12 @@
     "%@ days" : {
       "comment" : "A duration in days",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Tg."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -279,6 +303,12 @@
     "%@ h" : {
       "comment" : "A duration in hours",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Std."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -343,6 +373,12 @@
     },
     "%@ in %@ at %lld percent" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ in Phase %@, bei %lld Prozent"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -414,6 +450,12 @@
     "%@ min" : {
       "comment" : "A duration in minutes",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Min."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -478,6 +520,12 @@
     },
     "%lld" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -542,6 +590,12 @@
     },
     "%lld active" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld aktiv"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -606,6 +660,12 @@
     },
     "%lld bpm" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld S/min"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -671,6 +731,12 @@
     "%lld dose%@" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosen: %1$lld"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -742,6 +808,12 @@
     "%lld entries" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einträge: %lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -806,6 +878,12 @@
     },
     "%lld items" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemente: %lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -870,6 +948,12 @@
     },
     "%lld of %lld today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute %1$lld von %2$lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -934,6 +1018,12 @@
     },
     "%lldh" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Std."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -998,6 +1088,12 @@
     },
     "%lldh %lldm" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Std. %lld Min."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -1068,6 +1164,12 @@
     },
     "%lldm" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Min."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1132,6 +1234,24 @@
     },
     "^[%lld entry](inflect: true)" : {
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Eintrag"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Einträge"
+                }
+              }
+            }
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1220,6 +1340,12 @@
     },
     "+%lld more" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld weitere"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1285,6 +1411,12 @@
     "A night sky, five suits, fireworks" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nachthimmel, fünf Kartenfarben, Feuerwerk"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1350,6 +1482,12 @@
     "A sky that follows the day" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Himmel, der dem Tag folgt"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1414,6 +1552,12 @@
     },
     "About right" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genau richtig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1478,6 +1622,12 @@
     },
     "Afterglow" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afterglow"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1544,6 +1694,12 @@
       "comment" : "Alcohol drink: percentage of alcohol by volume",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkoholgehalt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -1614,6 +1770,12 @@
     },
     "All taken" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles genommen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1678,6 +1840,12 @@
     },
     "and %lld more" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "und %lld weitere"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1742,6 +1910,12 @@
     },
     "Anytime" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jederzeit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1806,6 +1980,12 @@
     },
     "Aurora" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aurora"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1870,6 +2050,12 @@
     },
     "Beer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bier"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1934,6 +2120,12 @@
     },
     "Biweekly" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle zwei Wochen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1999,6 +2191,12 @@
     "Black lacquer, gold leaf, a city after dark" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwarzer Lack, Blattgold, eine Stadt bei Nacht"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2064,6 +2262,12 @@
     "Black, paper and signal cyan, from the effects index" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwarz, Papier und Signalcyan, aus dem Effektindex"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2128,6 +2332,12 @@
     },
     "Blood pressure" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blutdruck"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2192,6 +2402,12 @@
     },
     "Buccal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bukkal"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2256,6 +2472,12 @@
     },
     "By Mass" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Masse"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2320,6 +2542,12 @@
     },
     "By Volume" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Volumen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2385,6 +2613,12 @@
     "cap" : {
       "comment" : "Count unit after a number: one capsule",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kps."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2450,6 +2684,12 @@
     "caps" : {
       "comment" : "Count unit after a number: capsules",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kps."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2515,6 +2755,12 @@
     "Combine Repeated Entries" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholte Einträge zusammenfassen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2579,6 +2825,12 @@
     },
     "Come-up" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anfluten"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2643,6 +2895,12 @@
     },
     "Coming up" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flutet an"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2707,6 +2965,12 @@
     },
     "Concentration" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konzentration"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2772,6 +3036,12 @@
     "Cool blue-gray, quiet" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kühles Blaugrau, ruhig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2836,6 +3106,12 @@
     },
     "Countdown to your next scheduled med." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Countdown bis zum nächsten geplanten Medikament."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2900,6 +3176,12 @@
     },
     "Current Session" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktuelle Sitzung"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2964,6 +3246,12 @@
     },
     "Custom days" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene Tage"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3028,6 +3316,12 @@
     },
     "Custom interval" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Intervall"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3092,6 +3386,12 @@
     },
     "Daily" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Täglich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3156,6 +3456,12 @@
     },
     "Dark Mode" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dunkelmodus"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3221,6 +3527,12 @@
     "Deep purple night, a sleeping moon" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiefviolette Nacht, ein schlafender Mond"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3286,6 +3598,12 @@
     "Deep water, bioluminescence, jellyfish" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiefes Wasser, Biolumineszenz, Quallen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3350,6 +3668,12 @@
     },
     "dose.wiki" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dose.wiki"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3415,6 +3739,12 @@
     "drop" : {
       "comment" : "Count unit after a number: one drop",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tr."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3480,6 +3810,12 @@
     "drops" : {
       "comment" : "Count unit after a number: drops",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tr."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3544,6 +3880,12 @@
     },
     "Due" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fällig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3608,6 +3950,12 @@
     },
     "Due · %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fällig · %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3672,6 +4020,12 @@
     },
     "Due now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jetzt fällig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3736,6 +4090,12 @@
     },
     "effects end around %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirkung endet gegen %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3800,6 +4160,12 @@
     },
     "ely.pink" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ely.pink"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3865,6 +4231,12 @@
     "Emerald velvet, gold foil, red, gold and green" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smaragdsamt, Goldfolie, Rot, Gold und Grün"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3929,6 +4301,12 @@
     },
     "Empty stomach" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leerer Magen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3994,6 +4372,12 @@
     "Engraved gold, a plum night, a turning wheel" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graviertes Gold, eine pflaumenfarbene Nacht, ein drehendes Rad"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4059,6 +4443,12 @@
     "Entries" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einträge"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4123,6 +4513,12 @@
     },
     "Every %lld days" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle %lld Tage"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4187,6 +4583,12 @@
     },
     "Every 2 days" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle 2 Tage"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4251,6 +4653,12 @@
     },
     "Every 2 weeks" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle 2 Wochen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4315,6 +4723,12 @@
     },
     "Every other day" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden zweiten Tag"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4379,6 +4793,12 @@
     },
     "Fasted" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nüchtern"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4444,6 +4864,12 @@
     "Fireflies over a dark meadow" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glühwürmchen über einer dunklen Wiese"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4508,6 +4934,12 @@
     },
     "Follow System" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wie im System"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4572,6 +5004,12 @@
     },
     "Full meal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volle Mahlzeit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4636,6 +5074,12 @@
     },
     "Gatsby" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gatsby"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4700,6 +5144,12 @@
     },
     "Glyph" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glyphe"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4764,6 +5214,12 @@
     },
     "Graphite" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graphit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4828,6 +5284,12 @@
     },
     "Hanabi" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hanabi"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4892,6 +5354,12 @@
     },
     "Heart rate" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herzfrequenz"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4956,6 +5424,12 @@
     },
     "heavy" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sehr stark"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5020,6 +5494,12 @@
     },
     "Hebi Arcade" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hebi Arcade"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5084,6 +5564,12 @@
     },
     "High confidence" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hohe Sicherheit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5148,6 +5634,12 @@
     },
     "Inhalation" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inhalation"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5212,6 +5704,12 @@
     },
     "Insufflation" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nasal"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5276,6 +5774,12 @@
     },
     "Intensity" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intensität"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5340,6 +5844,12 @@
     },
     "Intramuscular" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intramuskulär"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5404,6 +5914,12 @@
     },
     "Intravenous" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intravenös"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5468,6 +5984,12 @@
     },
     "Inventory" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorrat"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5532,6 +6054,12 @@
     },
     "Irie" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Irie"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5596,6 +6124,12 @@
     },
     "Jellyfish" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualle"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5660,6 +6194,12 @@
     },
     "Kaleidoscope" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaleidoskop"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5724,6 +6264,12 @@
     },
     "Kumo" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kumo"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5788,6 +6334,12 @@
     },
     "Last entry" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzter Eintrag"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5852,6 +6404,12 @@
     },
     "Last Entry" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzter Eintrag"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5916,6 +6474,12 @@
     },
     "Left abdomen" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bauch links"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5980,6 +6544,12 @@
     },
     "Left arm" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arm links"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6044,6 +6614,12 @@
     },
     "Left glute" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesäß links"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6108,6 +6684,12 @@
     },
     "Left hip (ventrogluteal)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hüfte links (ventrogluteal)"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6172,6 +6754,12 @@
     },
     "Left thigh" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oberschenkel links"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6236,6 +6824,12 @@
     },
     "Less" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weniger"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6300,6 +6894,12 @@
     },
     "Less than usual" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weniger als sonst"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6364,6 +6964,12 @@
     },
     "Light Mode" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hellmodus"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6428,6 +7034,12 @@
     },
     "Light snack" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kleiner Snack"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6492,6 +7104,12 @@
     },
     "Linen" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leinen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6556,6 +7174,12 @@
     },
     "Logs one dose of a scheduled med." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trägt eine Dosis eines geplanten Medikaments ein."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6620,6 +7244,12 @@
     },
     "Logs your remaining supplements for today." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trägt deine restlichen Supplements für heute ein."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6684,6 +7314,12 @@
     },
     "Low confidence" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geringe Sicherheit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6748,6 +7384,12 @@
     },
     "Me" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6812,6 +7454,12 @@
     },
     "Meal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mahlzeit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6876,6 +7524,12 @@
     },
     "Med identity" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6940,6 +7594,12 @@
     },
     "Medium confidence" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittlere Sicherheit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7004,6 +7664,12 @@
     },
     "Meds" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikamente"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7068,6 +7734,12 @@
     },
     "Monthly" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monatlich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7132,6 +7804,12 @@
     },
     "More" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7196,6 +7874,12 @@
     },
     "More than usual" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehr als sonst"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7261,6 +7945,12 @@
     "Neon City on a CRT" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neon City auf einem Röhrenbildschirm"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7326,6 +8016,12 @@
     "Neutral grays, nothing moving" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neutrale Grautöne, nichts bewegt sich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7390,6 +8086,12 @@
     },
     "Next Dose" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste Dosis"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7454,6 +8156,12 @@
     },
     "Next reminder" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nächste Erinnerung"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7519,6 +8227,12 @@
     "Night and pink, stickers and pixels" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nacht und Pink, Sticker und Pixel"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7583,6 +8297,12 @@
     },
     "No active session" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine aktive Sitzung"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7647,6 +8367,12 @@
     },
     "No entries yet" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Einträge"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7711,6 +8437,12 @@
     },
     "No meds today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute keine Medikamente"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7775,6 +8507,12 @@
     },
     "No recent entries" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Einträge in letzter Zeit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7839,6 +8577,12 @@
     },
     "Note" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notiz"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7903,6 +8647,12 @@
     },
     "Nothing active" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts aktiv"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7967,6 +8717,12 @@
     },
     "Nothing active now" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerade nichts aktiv"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8031,6 +8787,12 @@
     },
     "Nothing due" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts fällig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8095,6 +8857,12 @@
     },
     "Nothing tracked" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts erfasst"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8159,6 +8927,12 @@
     },
     "Offset" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abklingen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8223,6 +8997,12 @@
     },
     "Onset" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beginn"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8287,6 +9067,12 @@
     },
     "Oral" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oral"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8351,6 +9137,12 @@
     },
     "Other" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8415,6 +9207,12 @@
     },
     "Out" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aufgebraucht"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8479,6 +9277,12 @@
     },
     "Paper Garden" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papiergarten"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8543,6 +9347,12 @@
     },
     "Peak" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8607,6 +9417,12 @@
     },
     "peak %@ to %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak %@ bis %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -8678,6 +9494,12 @@
     "Periwinkle, snow and frost" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immergrünblau, Schnee und Frost"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8742,6 +9564,12 @@
     },
     "Pint" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pint"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8806,6 +9634,12 @@
     },
     "Piru" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piru"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8871,6 +9705,12 @@
     "Plum and fuchsia, from the open encyclopedia" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pflaume und Fuchsia, aus der freien Enzyklopädie"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8936,6 +9776,12 @@
     "Record %lld Entries" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Einträge anlegen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9000,6 +9846,12 @@
     },
     "Rectal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rektal"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9064,6 +9916,12 @@
     },
     "Right abdomen" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bauch rechts"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9128,6 +9986,12 @@
     },
     "Right arm" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arm rechts"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9192,6 +10056,12 @@
     },
     "Right glute" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gesäß rechts"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9256,6 +10126,12 @@
     },
     "Right hip (ventrogluteal)" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hüfte rechts (ventrogluteal)"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9320,6 +10196,12 @@
     },
     "Right thigh" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oberschenkel rechts"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9384,6 +10266,12 @@
     },
     "See how much you have left of what you track." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh, wie viel du noch hast von allem, was du verfolgst."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9448,6 +10336,12 @@
     },
     "See the entries in your current session." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh die Einträge deiner aktuellen Sitzung."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9512,6 +10406,12 @@
     },
     "See today's med schedule and record a dose from the Home Screen." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh deinen heutigen Medikamentenplan und trage direkt vom Home-Bildschirm eine Dosis ein."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9576,6 +10476,12 @@
     },
     "See your most recent entry and when it was recorded." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh deinen letzten Eintrag und wann er eingetragen wurde."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9640,6 +10546,12 @@
     },
     "Selenia" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selenia"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9704,6 +10616,12 @@
     },
     "Session" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sitzung"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9768,6 +10686,12 @@
     },
     "Shot" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shot"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9832,6 +10756,12 @@
     },
     "Since %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seit %@"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9896,6 +10826,12 @@
     },
     "Slate" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schiefer"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9960,6 +10896,12 @@
     },
     "Snack" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snack"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10025,6 +10967,12 @@
     "Soft pink, hot pink, liquid glass" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zartrosa, Pink, Liquid Glass"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10089,6 +11037,12 @@
     },
     "Specific days" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bestimmte Tage"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10153,6 +11107,12 @@
     },
     "Starfield" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sternenfeld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10218,6 +11178,12 @@
     "Steel blue and gold under a thousand stars" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stahlblau und Gold unter tausend Sternen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10283,6 +11249,12 @@
     "Strength" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stärke"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10347,6 +11319,12 @@
     },
     "Subcutaneous" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subkutan"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10411,6 +11389,12 @@
     },
     "Sublingual" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sublingual"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10475,6 +11459,12 @@
     },
     "substance.wiki" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "substance.wiki"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10539,6 +11529,12 @@
     },
     "Supplements" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supplements"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10604,6 +11600,12 @@
     "tab" : {
       "comment" : "Count unit after a number: one tablet",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tbl."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10669,6 +11671,12 @@
     "tabs" : {
       "comment" : "Count unit after a number: tablets",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tbl."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10733,6 +11741,12 @@
     },
     "Take %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nehmen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10797,6 +11811,12 @@
     },
     "Take all supplements" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Supplements nehmen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10861,6 +11881,12 @@
     },
     "Take Med" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medikament nehmen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10925,6 +11951,12 @@
     },
     "Take Supplements" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supplements nehmen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10989,6 +12021,12 @@
     },
     "That's everything today." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das ist alles für heute."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11053,6 +12091,12 @@
     },
     "This curve reaches the heavy dose range" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Kurve erreicht den sehr starken Dosisbereich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11117,6 +12161,12 @@
     },
     "Timeline" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeitleiste"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11182,6 +12232,12 @@
     "Today" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11246,6 +12302,12 @@
     },
     "Today's Meds" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heutige Medikamente"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11310,6 +12372,12 @@
     },
     "Transdermal" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transdermal"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11374,6 +12442,12 @@
     },
     "Tsuki" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tsuki"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11439,6 +12513,12 @@
     "unit" : {
       "comment" : "Count unit after a number: one unit",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11504,6 +12584,12 @@
     "units" : {
       "comment" : "Count unit after a number: units",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11568,6 +12654,12 @@
     },
     "Unverified" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht verifiziert"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11633,6 +12725,12 @@
     "Warm paper and charcoal, quiet" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warmes Papier und Kohle, ruhig"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11698,6 +12796,12 @@
     "Washi, raked sand, sakura" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Washi, geharkter Sand, Sakura"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11762,6 +12866,12 @@
     },
     "Wearing off" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klingt ab"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11826,6 +12936,12 @@
     },
     "Weekly" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wöchentlich"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11890,6 +13006,12 @@
     },
     "Wine" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wein"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11954,6 +13076,12 @@
     },
     "Yuki" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yuki"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",

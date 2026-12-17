@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Apply zh-Hans, zh-Hant, es, ko, ja, fr, pt-BR, ru and tr translations to the string catalogs.
+"""Apply zh-Hans, zh-Hant, es, ko, ja, fr, pt-BR, ru, tr and de translations to the string catalogs.
 
 Chinese lives in `T` below (English -> (Simplified, Traditional)); Spanish lives in
 `localization/es_translations.py` (English -> Spanish), Korean in
 `localization/ko_translations.py`, Japanese in `localization/ja_translations.py`,
 French in `localization/fr_translations.py`, Brazilian Portuguese in
 `localization/pt_br_translations.py`, Russian in `localization/ru_translations.py`,
-and Turkish in `localization/tr_translations.py`. Each table applies to the
+Turkish in `localization/tr_translations.py`, and German in
+`localization/de_translations.py`. Each table applies to the
 catalog keys it covers. See the corresponding style guides in `localization/`.
 """
 
@@ -10848,7 +10849,19 @@ def apply_translations(
     return translated_count, added, missing
 
 
-CANONICAL_LANGUAGES = ("zh-Hans", "zh-Hant", "es", "es-ES", "ko", "ja", "fr", "pt-BR", "ru", "tr")
+CANONICAL_LANGUAGES = (
+    "zh-Hans",
+    "zh-Hant",
+    "es",
+    "es-ES",
+    "ko",
+    "ja",
+    "fr",
+    "pt-BR",
+    "ru",
+    "tr",
+    "de",
+)
 
 
 def canonicalize_catalogs(project_path: Path, languages=CANONICAL_LANGUAGES) -> bool:
@@ -10981,6 +10994,12 @@ try:
 except ImportError:
     TR: dict[str, str] = {}
 
+try:
+    from de_translations import DE, DE_PLURALS
+except ImportError:
+    DE: dict[str, str] = {}
+    DE_PLURALS: dict[str, tuple[str, str]] = {}
+
 # `es` is neutral Spanish for every region. `es-ES` is authored as only the few
 # strings Spain must see differently (the iOS Settings app is "Ajustes" there),
 # but written out in full: iOS does NOT fall back per key from es-ES to es — a
@@ -10990,7 +11009,9 @@ except ImportError:
 # Russian for every region; the app ships no regional variant of it. Its counted
 # phrases are plural variations (`RU_PLURALS`): Foundation does not inflect Russian.
 # `tr` is Turkish; a noun after a number stays singular, so its counted phrases
-# are written plainly, without inflection markup.
+# are written plainly, without inflection markup. `de` is German for every region;
+# its counted phrases are plural variations (`DE_PLURALS`), because Android's
+# stand-in for Foundation's inflection does not know German.
 EXTRA_LANGUAGES = {
     "es": ES,
     "es-ES": {**ES, **ES_ES},
@@ -11000,6 +11021,7 @@ EXTRA_LANGUAGES = {
     "pt-BR": PT_BR,
     "ru": {**RU, **RU_PLURALS},
     "tr": TR,
+    "de": {**DE, **DE_PLURALS},
 }
 
 if __name__ == "__main__":

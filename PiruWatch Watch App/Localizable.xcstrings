@@ -3,6 +3,12 @@
   "strings" : {
     "%@ %@" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -61,6 +67,12 @@
     },
     "%@ mL" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mL"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -125,6 +137,12 @@
     },
     "%@ mL · %@%%" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ mL · %@ %%"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -195,6 +213,12 @@
     },
     "%@%% ABV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %% vol"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -259,6 +283,12 @@
     },
     "%lld of %lld taken" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld von %lld genommen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -323,6 +353,24 @@
     },
     "^[%lld entry](inflect: true) syncing" : {
       "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Eintrag wird synchronisiert"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Einträge werden synchronisiert"
+                }
+              }
+            }
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -411,6 +459,12 @@
     },
     "≈ %@ g · ≈ %@ drinks" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ %@ g · ≈ %@ Gläser"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -477,6 +531,12 @@
       "comment" : "Alcohol drink: percentage of alcohol by volume",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkoholgehalt"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -535,6 +595,12 @@
     },
     "Amount" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menge"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -599,6 +665,12 @@
     },
     "Beer" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bier"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -663,6 +735,12 @@
     },
     "By Mass" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Masse"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -727,6 +805,12 @@
     },
     "By Volume" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Volumen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -791,6 +875,12 @@
     },
     "Collapses the list" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klappt die Liste ein"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -855,6 +945,12 @@
     },
     "Concentration" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konzentration"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -919,6 +1015,12 @@
     },
     "Decrease ABV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkoholgehalt verringern"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -983,6 +1085,12 @@
     },
     "Drink" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getränk"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1047,6 +1155,12 @@
     },
     "Expands the list" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klappt die Liste auf"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1111,6 +1225,12 @@
     },
     "Favorite" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorit"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1175,6 +1295,12 @@
     },
     "Favorite a substance or record an entry on your iPhone to find it here." : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markiere eine Substanz als Favorit oder trage auf deinem iPhone einen Eintrag ein, dann findest du sie hier."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1239,6 +1365,12 @@
     },
     "Increase ABV" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkoholgehalt erhöhen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1303,6 +1435,12 @@
     },
     "Log" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eintragen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1367,6 +1505,12 @@
     },
     "Logged" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingetragen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1431,6 +1575,12 @@
     },
     "My Meds" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meine Medikamente"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1495,6 +1645,12 @@
     },
     "No Drink Presets" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Getränkevorlagen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1559,6 +1715,12 @@
     },
     "No Favorites Yet" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Favoriten"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1623,6 +1785,12 @@
     },
     "No meds today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute keine Medikamente"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1687,6 +1855,12 @@
     },
     "Not taken yet" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht genommen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1751,6 +1925,12 @@
     },
     "Pint" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pint"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1815,6 +1995,12 @@
     },
     "Quick Log" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelleintrag"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1879,6 +2065,12 @@
     },
     "Records this entry" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legt diesen Eintrag an"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1943,6 +2135,12 @@
     },
     "Removes this entry" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernt diesen Eintrag"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2007,6 +2205,12 @@
     },
     "Shot" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shot"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2071,6 +2275,12 @@
     },
     "Skipped" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgelassen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2135,6 +2345,12 @@
     },
     "Skipped for today" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für heute ausgelassen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2200,6 +2416,12 @@
     "Strength" : {
       "extractionState" : "stale",
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stärke"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2264,6 +2486,12 @@
     },
     "Supplements" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supplements"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2328,6 +2556,12 @@
     },
     "Syncing to iPhone" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird mit dem iPhone synchronisiert"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2392,6 +2626,12 @@
     },
     "Take All" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle nehmen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2456,6 +2696,12 @@
     },
     "Taken" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genommen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2520,6 +2766,12 @@
     },
     "Volume" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumen"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2584,6 +2836,12 @@
     },
     "Wine" : {
       "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wein"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
