@@ -10757,15 +10757,20 @@ def serialize_catalog(data: dict) -> str:
     return text.replace('" : {}', '" : {\n\n    }')
 
 
-def plural_variations(forms: tuple[str, str, str]) -> dict:
-    """A Russian-style counted string as a String Catalog `plural` variation.
+def plural_variations(forms: tuple[str, ...]) -> dict:
+    """A counted string as a String Catalog `plural` variation.
 
-    `forms` are the CLDR `one`, `few` and `many` texts ("%lld доза", "%lld дозы",
-    "%lld доз"). A fraction reads like `few` ("1,5 дозы"), so `other` repeats it.
+    `forms` are the language's CLDR forms: `one` and `other` for German ("%lld Dosis",
+    "%lld Dosen"), or `one`, `few` and `many` for Russian ("%lld доза", "%lld дозы",
+    "%lld доз"). A Russian fraction reads like `few` ("1,5 дозы"), so its `other` repeats it.
     Categories are written in the alphabetical order Xcode stores them in.
     """
-    one, few, many = forms
-    values = {"few": few, "many": many, "one": one, "other": few}
+    if len(forms) == 2:
+        one, other = forms
+        values = {"one": one, "other": other}
+    else:
+        one, few, many = forms
+        values = {"few": few, "many": many, "one": one, "other": few}
     return {
         category: {"stringUnit": {"state": "translated", "value": value}}
         for category, value in values.items()
@@ -10776,7 +10781,7 @@ def apply_translations(
     catalog_path: Path,
     translations: dict,
     insert_keys: set | None = None,
-    extra_languages: dict[str, dict[str, str | tuple[str, str, str]]] | None = None,
+    extra_languages: dict[str, dict[str, str | tuple[str, ...]]] | None = None,
 ):
     """Fill zh-Hans/zh-Hant for every catalog key present in `translations`,
     then every language in `extra_languages` ({"es": {English: Spanish}}) for
@@ -10785,7 +10790,8 @@ def apply_translations(
     A language value that is a tuple of CLDR plural forms (see
     `plural_variations`) becomes that key's plural variation instead of a single
     string: the form for a counted key in a language Foundation's inflection
-    engine does not agree, such as Russian.
+    engine does not agree, such as Russian, or that Android's stand-in for it
+    does not know, such as German.
 
     By default this only updates keys Xcode has already extracted and never
     adds new ones, so a catalog stays scoped to the strings its target
