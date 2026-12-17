@@ -89,6 +89,7 @@ LOCALES = {
     "pt-BR": "pt_BR",
     "ru": "ru_RU",
     "tr": "tr_TR",
+    "de": "de_DE",
 }
 TOUR_SOURCE = REPO / "Piru/Utilities/ScreenshotTour.swift"
 # Builds go on the build SSD when it is mounted: the repo's shared folder,
@@ -529,7 +530,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--locales",
         default="en,zh-Hans",
-        help="comma list of en, zh-Hans, zh-Hant, es, ko, ja, fr, pt-BR, ru, tr",
+        help="comma list of en, zh-Hans, zh-Hant, es, ko, ja, fr, pt-BR, ru, tr, de",
     )
     parser.add_argument("--appearance", choices=["light", "dark", "both"], default="light")
     parser.add_argument(

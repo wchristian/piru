@@ -47,4 +47,16 @@ struct InflectedStringTests {
         )
         #expect(String(text.characters) == expected)
     }
+
+    /// German counted phrases are plural variations, because Android's stand-in for
+    /// Foundation's inflection reads German as English.
+    @Test(arguments: [(1, "1 Dosis"), (2, "2 Dosen")])
+    func `German counts agree in their two forms`(count: Int, expected: String) throws {
+        let path = try #require(Bundle.main.path(forResource: "de", ofType: "lproj"))
+        let german = try #require(Bundle(path: path))
+        let text = AttributedString(
+            localized: "^[\(count) dose](inflect: true)", bundle: german, locale: Locale(identifier: "de_DE"),
+        )
+        #expect(String(text.characters) == expected)
+    }
 }

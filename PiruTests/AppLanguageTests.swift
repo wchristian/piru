@@ -14,7 +14,7 @@ struct AppLanguageTests {
     @Test
     func `Offers exactly the localizations the catalogs ship`() {
         let offered = AppLanguage.allCases.compactMap(\.localization)
-        #expect(offered == ["en", "zh-Hans", "zh-Hant", "es", "es-ES", "ko", "ja", "fr", "pt-BR", "ru", "tr"])
+        #expect(offered == ["en", "zh-Hans", "zh-Hant", "es", "es-ES", "ko", "ja", "fr", "pt-BR", "ru", "tr", "de"])
         let shipped = Set(Bundle.main.localizations).subtracting(["Base"])
         #expect(Set(offered).isSubset(of: shipped))
     }
@@ -29,6 +29,7 @@ struct AppLanguageTests {
         #expect(AppLanguage.portugueseBrazil.nativeName == "Português (Brasil)")
         #expect(AppLanguage.russian.nativeName == "Русский")
         #expect(AppLanguage.turkish.nativeName == "Türkçe")
+        #expect(AppLanguage.german.nativeName == "Deutsch")
     }
 
     @Test
@@ -40,12 +41,13 @@ struct AppLanguageTests {
         #expect(AppLanguage(appleLanguages: ["pt-BR"]) == .portugueseBrazil)
         #expect(AppLanguage(appleLanguages: ["ru"]) == .russian)
         #expect(AppLanguage(appleLanguages: ["tr"]) == .turkish)
+        #expect(AppLanguage(appleLanguages: ["de"]) == .german)
         #expect(AppLanguage(appleLanguages: ["fr-FR", "en"]) == .system)
     }
 
     @Test
     func `System resolves to the device's best shipped language; a choice resolves to itself`() {
-        let shipped = ["Base", "en", "zh-Hans", "zh-Hant", "es", "es-ES", "ja", "fr", "pt-BR", "ru", "tr"]
+        let shipped = ["Base", "en", "zh-Hans", "zh-Hant", "es", "es-ES", "ja", "fr", "pt-BR", "ru", "tr", "de"]
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["zh-Hans-FR", "en"], available: shipped) == "zh-Hans")
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["es-MX"], available: shipped) == "es")
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["fr-FR"], available: shipped) == "fr")
@@ -53,6 +55,7 @@ struct AppLanguageTests {
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["pt-BR"], available: shipped) == "pt-BR")
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["ru-RU"], available: shipped) == "ru")
         #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["tr-TR"], available: shipped) == "tr")
+        #expect(AppLanguage.resolvedLocalization(for: .system, preferred: ["de-AT"], available: shipped) == "de")
         #expect(AppLanguage.resolvedLocalization(for: .spanish, preferred: ["zh-Hans"], available: shipped) == "es")
     }
 
@@ -106,8 +109,8 @@ struct AppLanguageTests {
         #expect(ContentLanguage(localization: "zh-Hant") == .zhHant)
         #expect(ContentLanguage(localization: "zh-Hans") == .zhHans)
         #expect(ContentLanguage(localization: "en") == .en)
-        // Korean, French, Portuguese, Russian and Turkish read the English substance text (the
-        // database carries no prose in them); only the substance titles are localized.
+        // Korean, French, Portuguese, Russian, Turkish and German read the English substance
+        // text (the database carries no prose in them); only the substance titles are localized.
         #expect(ContentLanguage(localization: "ko") == .ko)
         #expect(ContentLanguage(localization: "ko-KR") == .ko)
         #expect(ContentLanguage(localization: "ja-JP") == .ja)
@@ -118,7 +121,9 @@ struct AppLanguageTests {
         #expect(ContentLanguage(localization: "ru-UA") == .ru)
         #expect(ContentLanguage(localization: "tr") == .tr)
         #expect(ContentLanguage(localization: "tr-TR") == .tr)
-        for language in [ContentLanguage.ko, .ja, .fr, .ptBR, .ru, .tr] {
+        #expect(ContentLanguage(localization: "de") == .de)
+        #expect(ContentLanguage(localization: "de-CH") == .de)
+        for language in [ContentLanguage.ko, .ja, .fr, .ptBR, .ru, .tr, .de] {
             #expect(!language.isChinese)
             #expect(language.clauses(column: "language") == ContentLanguage.en.clauses(column: "language"))
         }

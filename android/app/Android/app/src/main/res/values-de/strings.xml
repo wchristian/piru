@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_shortcut_short">Melden</string>
+    <string name="report_shortcut_long">Problem melden</string>
+    <string name="report_failed">Der Bericht konnte nicht geschrieben werden.</string>
+</resources>
