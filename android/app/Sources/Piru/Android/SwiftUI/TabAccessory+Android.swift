@@ -21,6 +21,25 @@ extension View {
     func tabViewBottomAccessory(@ViewBuilder content: () -> some View) -> some View {
         AndroidAccessoryHost(tabs: self, accessory: content())
     }
+
+    /// Room below a tab's scroll content, so that its last row can scroll clear of the dock,
+    /// which floats over every tab and, folded, still covers the trailing side. iOS needs none:
+    /// its tab bar minimizes on scroll and takes the accessory along. Vendor patch 0022 keeps
+    /// the scroll views nested in a screen from adding the room again.
+    func dockClearance() -> some View {
+        let dockTop = DockMetrics.expandedHeight + DockMetrics.navigationBarClearance - DockMetrics.navigationBarHeight
+        return contentMargins(.bottom, dockTop + Spacing.xxl, for: .scrollContent)
+    }
+}
+
+private enum DockMetrics {
+    /// How far the dock sits above the bottom: the Material navigation bar and a gap.
+    static let navigationBarClearance: CGFloat = 88
+
+    /// SkipUI's navigation bar, where a tab's content ends.
+    static let navigationBarHeight: CGFloat = 80
+
+    static let expandedHeight: CGFloat = 52
 }
 
 /// Whether the dock is folded, written by the scroll observer and the tab bar.
@@ -72,9 +91,6 @@ private struct FoldingDock<Accessory: View>: View {
 
     @Environment(\.appNavigator) private var navigator
 
-    /// Height of the Material navigation bar the dock sits above.
-    private static var navigationBarClearance: CGFloat { 88 }
-
     /// The folded capsule's size: about the width iOS gives the inline accessory between the
     /// minimized tab bar's two buttons, which is the layout the inline placement is drawn for.
     private static var foldedSize: CGSize { CGSize(width: 200, height: 44) }
@@ -93,8 +109,8 @@ private struct FoldingDock<Accessory: View>: View {
                 .frame(
                     minWidth: folded ? Self.foldedSize.width : nil,
                     maxWidth: folded ? Self.foldedSize.width : .infinity,
-                    minHeight: folded ? Self.foldedSize.height : 52,
-                    maxHeight: folded ? Self.foldedSize.height : 52,
+                    minHeight: folded ? Self.foldedSize.height : DockMetrics.expandedHeight,
+                    maxHeight: folded ? Self.foldedSize.height : DockMetrics.expandedHeight,
                 )
                 // iOS's glass bar: gray on a dark page (a shadow cannot show on black),
                 // near-white on a light one, edged by a hairline.
@@ -104,7 +120,7 @@ private struct FoldingDock<Accessory: View>: View {
                 .shadow(color: .black.opacity(0.15), radius: 8, y: 2)
         }
         .padding(.horizontal, 16)
-        .padding(.bottom, Self.navigationBarClearance)
+        .padding(.bottom, DockMetrics.navigationBarClearance)
         .animation(.snappy, value: folded)
         .onChange(of: navigator.selectedTab) {
             DockFold.shared.isFolded = false

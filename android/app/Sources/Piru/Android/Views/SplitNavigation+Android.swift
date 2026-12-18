@@ -17,14 +17,18 @@ struct AndroidSplitNavigation<Root: View>: View {
     }
 
     var body: some View {
-        if horizontalSizeClass == .regular {
-            panes(split)
-        } else {
-            NavigationStack(path: navigator.pathBinding(for: tab)) {
-                root
-                    .withAppDestinations()
+        // Every screen of the tab, its root and whatever is pushed, scrolls clear of the dock.
+        Group {
+            if horizontalSizeClass == .regular {
+                panes(split)
+            } else {
+                NavigationStack(path: navigator.pathBinding(for: tab)) {
+                    root
+                        .withAppDestinations()
+                }
             }
         }
+        .dockClearance()
     }
 
     private func panes(_ split: SplitPath) -> some View {

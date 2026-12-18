@@ -1,0 +1,102 @@
+Entry, session and substance pages, pharma table, filter bars: keep the bottom margin for the floating dock where it belongs. Skip's contentMargins replaces the margins of every edge, not only the named ones, so a page's own .top margin dropped it; the pharma table's horizontal scroll view applied it a second time and cut off its last rows; the filter bars, pinned outside their list, grew by it.
+
+diff --git a/Piru/Views/Journal/EntryDetailView.swift b/Piru/Views/Journal/EntryDetailView.swift
+index 0f5555d2..98449a47 100644
+--- a/Piru/Views/Journal/EntryDetailView.swift
++++ b/Piru/Views/Journal/EntryDetailView.swift
+@@ -119,7 +119,10 @@ struct EntryDetailView: View {
+         }
+         .insetGroupedListStyle()
+         .scrollContentBackground(.hidden)
+-        .contentMargins(.top, 0, for: .scrollContent)
++        #if !os(Android)
++            // Skip replaces every edge's margin, so this would drop `dockClearance()`.
++            .contentMargins(.top, 0, for: .scrollContent)
++        #endif
+         #if canImport(UIKit)
+             .listSectionSpacing(20)
+         #endif
+diff --git a/Piru/Views/Journal/JournalActiveFilterBar.swift b/Piru/Views/Journal/JournalActiveFilterBar.swift
+index 0efde086..fb0893ba 100644
+--- a/Piru/Views/Journal/JournalActiveFilterBar.swift
++++ b/Piru/Views/Journal/JournalActiveFilterBar.swift
+@@ -41,6 +41,10 @@ struct JournalActiveFilterBar: View {
+             .padding(.vertical, Spacing.xs)
+         }
+         .scrollIndicators(.hidden)
++        #if os(Android)
++            // `dockClearance()` is for the vertical scroll; this bar is pinned above it and would grow.
++            .contentMargins(.bottom, 0, for: .scrollContent)
++        #endif
+     }
+ }
+ 
+diff --git a/Piru/Views/Journal/Session/SessionDetailView.swift b/Piru/Views/Journal/Session/SessionDetailView.swift
+index cf1ce94d..a713954b 100644
+--- a/Piru/Views/Journal/Session/SessionDetailView.swift
++++ b/Piru/Views/Journal/Session/SessionDetailView.swift
+@@ -302,13 +302,16 @@ struct SessionDetailView: View {
+         }
+         .insetGroupedListStyle()
+         .scrollContentBackground(.hidden)
+-        .contentMargins(.top, 0, for: .scrollContent)
++        #if !os(Android)
++            // Skip replaces every edge's margin, so this would drop `dockClearance()`.
++            .contentMargins(.top, 0, for: .scrollContent)
++        #endif
+         #if canImport(UIKit)
+             // Section margins, not horizontal content margins: on a List those
+             // replace the safe area, so cards slide under iPhone Duo's vertical bar.
+             .listSectionMargins(.horizontal, Spacing.xxl)
+             .listSectionSpacing(Spacing.xxl)
+-        #else
++        #elseif !os(Android)
+             .contentMargins(.horizontal, Spacing.xxl, for: .scrollContent)
+         #endif
+             .skinBackdrop()
+diff --git a/Piru/Views/Library/SubstanceDetail/SubstanceDetailView.swift b/Piru/Views/Library/SubstanceDetail/SubstanceDetailView.swift
+index aa9054e0..43ca9341 100644
+--- a/Piru/Views/Library/SubstanceDetail/SubstanceDetailView.swift
++++ b/Piru/Views/Library/SubstanceDetail/SubstanceDetailView.swift
+@@ -214,7 +214,10 @@ struct SubstanceDetailView: View {
+         // The list's default top inset sits the title ~55pt under the bar. A
+         // system large title sits right beneath it, and this screen's first row
+         // *is* that title, so the inset only reads as a gap.
+-        .contentMargins(.top, 0, for: .scrollContent)
++        #if !os(Android)
++            // Skip replaces every edge's margin, so this would drop `dockClearance()`.
++            .contentMargins(.top, 0, for: .scrollContent)
++        #endif
+         // Deriving a `Bool` (not the raw offset) means the action fires only on
+         // the handoff itself, not on every scroll frame.
+         //
+diff --git a/Piru/Views/Tools/Inventory/InventoryMenus.swift b/Piru/Views/Tools/Inventory/InventoryMenus.swift
+index 84ee6b2a..66d774e5 100644
+--- a/Piru/Views/Tools/Inventory/InventoryMenus.swift
++++ b/Piru/Views/Tools/Inventory/InventoryMenus.swift
+@@ -214,6 +214,10 @@ struct InventoryFilterBar: View {
+             .padding(.vertical, Spacing.md)
+         }
+         .scrollIndicators(.hidden)
++        #if os(Android)
++            // `dockClearance()` is for the vertical scroll; this bar is pinned above it and would grow.
++            .contentMargins(.bottom, 0, for: .scrollContent)
++        #endif
+     }
+ 
+     private func chip(_ title: Text, remove: @escaping () -> Void) -> some View {
+diff --git a/Piru/Views/Tools/PharmaTableView.swift b/Piru/Views/Tools/PharmaTableView.swift
+index d350ff25..e703953a 100644
+--- a/Piru/Views/Tools/PharmaTableView.swift
++++ b/Piru/Views/Tools/PharmaTableView.swift
+@@ -350,6 +350,10 @@ private struct PharmaBodyRows: View {
+                         }
+                     }
+                 }
++                #if os(Android)
++                    // `dockClearance()` is for the vertical scroll; here it would cut off the last rows.
++                    .contentMargins(.bottom, 0, for: .scrollContent)
++                #endif
+                 .frame(width: dataViewportWidth)
+                 .onScrollGeometryChange(for: CGFloat.self) { geometry in
+                     geometry.contentOffset.x

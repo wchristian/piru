@@ -1,0 +1,102 @@
+Content margins are applied once, by the outermost scroll view: List, ScrollView and the lazy stacks and grids read them from the environment and left them there, so every scroll view nested inside (a horizontal chip row in a list row, a carousel) added the same margins again. A screen's bottom margin for the floating dock would otherwise make each of those strips taller by the dock's height. The lazy containers already clear the content padding they apply for their content in the same way. A sheet starts without the margins of the screen that presents it, which would leave the same room at its end.
+
+diff --git a/Sources/SkipUI/SkipUI/Containers/LazyHGrid.swift b/Sources/SkipUI/SkipUI/Containers/LazyHGrid.swift
+index 527b9bd..207b8b3 100644
+--- a/Sources/SkipUI/SkipUI/Containers/LazyHGrid.swift
++++ b/Sources/SkipUI/SkipUI/Containers/LazyHGrid.swift
+@@ -94,6 +94,7 @@ public struct LazyHGrid: View, Renderable {
+                 }
+                 EnvironmentValues.shared.setValues {
+                     $0.set_contentPadding(EdgeInsets())
++                    $0.set_contentMargins(nil)
+                     return ComposeResult.ok
+                 } in: {
+                 LazyHorizontalGrid(state: gridState, modifier: modifier, rows: gridCells, horizontalArrangement: horizontalArrangement, verticalArrangement: verticalArrangement, contentPadding: contentPadding, userScrollEnabled: isScrollEnabled, flingBehavior: flingBehavior) {
+diff --git a/Sources/SkipUI/SkipUI/Containers/LazyHStack.swift b/Sources/SkipUI/SkipUI/Containers/LazyHStack.swift
+index 2d8f25b..3230c80 100644
+--- a/Sources/SkipUI/SkipUI/Containers/LazyHStack.swift
++++ b/Sources/SkipUI/SkipUI/Containers/LazyHStack.swift
+@@ -90,6 +90,7 @@ public struct LazyHStack : View, Renderable {
+                 }
+                 EnvironmentValues.shared.setValues {
+                     $0.set_contentPadding(EdgeInsets())
++                    $0.set_contentMargins(nil)
+                     $0.set_horizontalStackVerticalAlignmentKey(alignment.key)
+                     return ComposeResult.ok
+                 } in: {
+diff --git a/Sources/SkipUI/SkipUI/Containers/LazyVGrid.swift b/Sources/SkipUI/SkipUI/Containers/LazyVGrid.swift
+index fc47524..b4c81c7 100644
+--- a/Sources/SkipUI/SkipUI/Containers/LazyVGrid.swift
++++ b/Sources/SkipUI/SkipUI/Containers/LazyVGrid.swift
+@@ -111,6 +111,7 @@ public struct LazyVGrid: View, Renderable {
+                     }
+                     EnvironmentValues.shared.setValues {
+                         $0.set_contentPadding(EdgeInsets())
++                        $0.set_contentMargins(nil)
+                         return ComposeResult.ok
+                     } in: {
+                     LazyVerticalGrid(state: gridState, modifier: Modifier.fillMaxWidth(), columns: gridCells, horizontalArrangement: horizontalArrangement, verticalArrangement: verticalArrangement, contentPadding: contentPadding, userScrollEnabled: isScrollEnabled, flingBehavior: flingBehavior) {
+diff --git a/Sources/SkipUI/SkipUI/Containers/LazyVStack.swift b/Sources/SkipUI/SkipUI/Containers/LazyVStack.swift
+index a3c4f9f..c542d5e 100644
+--- a/Sources/SkipUI/SkipUI/Containers/LazyVStack.swift
++++ b/Sources/SkipUI/SkipUI/Containers/LazyVStack.swift
+@@ -104,6 +104,7 @@ public struct LazyVStack : View, Renderable {
+                     }
+                     EnvironmentValues.shared.setValues {
+                         $0.set_contentPadding(EdgeInsets())
++                        $0.set_contentMargins(nil)
+                         return ComposeResult.ok
+                     } in: {
+                     LazyColumn(state: listState, modifier: Modifier.fillMaxWidth(), verticalArrangement: columnArrangement, horizontalAlignment: columnAlignment, contentPadding: contentPadding, userScrollEnabled: isScrollEnabled, flingBehavior: flingBehavior) {
+diff --git a/Sources/SkipUI/SkipUI/Containers/List.swift b/Sources/SkipUI/SkipUI/Containers/List.swift
+index 01fe6e6..d772803 100644
+--- a/Sources/SkipUI/SkipUI/Containers/List.swift
++++ b/Sources/SkipUI/SkipUI/Containers/List.swift
+@@ -300,6 +300,11 @@ public final class List : View, Renderable {
+         }
+         let listRowSpacing = EnvironmentValues.shared._listRowSpacing
+         let listVerticalArrangement = listRowSpacing != nil ? Arrangement.spacedBy(listRowSpacing!.dp) : Arrangement.Top
++        // The list applied the margins as its content padding; nested scroll views don't add them again
++        EnvironmentValues.shared.setValues {
++            $0.set_contentMargins(nil)
++            return ComposeResult.ok
++        } in: {
+         LazyColumn(state: reorderableState.listState, modifier: modifier.onPlaced { _ in
+             if forceUnanimatedItems.value && !isCoveredByKeyboard && !isSearching {
+                 // Reattach after the immediate layout has established the new positions.
+@@ -585,6 +590,7 @@ public final class List : View, Renderable {
+                 }
+             }
+         }
++        }
+     }
+ 
+     /// Isolates placement-state changes from the construction of a row's content.
+diff --git a/Sources/SkipUI/SkipUI/Containers/ScrollView.swift b/Sources/SkipUI/SkipUI/Containers/ScrollView.swift
+index a54183b..1698dcc 100644
+--- a/Sources/SkipUI/SkipUI/Containers/ScrollView.swift
++++ b/Sources/SkipUI/SkipUI/Containers/ScrollView.swift
+@@ -136,6 +136,10 @@ public struct ScrollView : View, Renderable {
+                         }
+                         EnvironmentValues.shared.setValues {
+                             $0.set_scrollViewAxes(axes)
++                            if wantsVerticalScroll || wantsHorizontalScroll {
++                                // This scroll view applied the margins above; nested scroll views don't add them again
++                                $0.set_contentMargins(nil)
++                            }
+                             return ComposeResult.ok
+                         } in: {
+                             PreferenceValues.shared.collectPreferences([builtinScrollAxisSetCollector]) {
+diff --git a/Sources/SkipUI/SkipUI/Layout/Presentation.swift b/Sources/SkipUI/SkipUI/Layout/Presentation.swift
+index 77fca2e..41121df 100644
+--- a/Sources/SkipUI/SkipUI/Layout/Presentation.swift
++++ b/Sources/SkipUI/SkipUI/Layout/Presentation.swift
+@@ -236,6 +236,8 @@ private let AlertDialogMaxWidth: Dp = 560.dp
+                             $0.set_sheetDepth(sheetDepth + 1)
+                         }
+                         $0.setdismiss(DismissAction(action: { isPresented.set(false) }))
++                        // The margins are for the presenting screen's scroll content
++                        $0.set_contentMargins(nil)
+                         return ComposeResult.ok
+                     } in: {
+                         PreferenceValues.shared.collectPreferences([interactiveDismissDisabledCollector, detentPreferencesCollector, dragIndicatorPreferencesCollector]) {
