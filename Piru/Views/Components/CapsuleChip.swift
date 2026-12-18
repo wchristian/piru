@@ -13,7 +13,8 @@ import SwiftUI
 /// The case comes from the chip, through `textCase`, so every source string is
 /// authored in its normal (capitalized) form and reads correctly where the same
 /// value is printed in a sentence or a list. Never `.lowercased()` a chip's text
-/// at a call site. `textCase` does nothing to Chinese.
+/// at a call site. `textCase` does nothing to Chinese, and German opts out
+/// (see ``CapsuleChipSize/wordCase``).
 ///
 /// The HIG sets no case for badges or tags; its rule is to pick one
 /// capitalization per element type and apply it everywhere (`writing.md`). The
@@ -40,10 +41,12 @@ enum CapsuleChipSize {
     case hero
 
     /// The case a ``ChipLabel/word`` takes at this size: lowercase on the small
-    /// chips, as written (capitalized) on the hero chip.
+    /// chips, as written (capitalized) on the hero chip. German keeps the
+    /// written form at every size, because German capitalizes nouns, and a
+    /// lowercased class name ("stimulans") reads as a spelling mistake.
     var wordCase: Text.Case? {
         switch self {
-        case .compact, .regular: .lowercase
+        case .compact, .regular: ContentLanguage.current == .de ? nil : .lowercase
         case .hero: nil
         }
     }
